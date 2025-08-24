@@ -1,0 +1,173 @@
+(footprint "Li-ion charger"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "aa3c43ec-0d80-4665-9201-209fc2f2d602")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Li-ion charger"
+		(at -1 8 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "a2feec2e-a343-41a2-a6e3-8d9888990fba")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "374e2256-20ff-47c9-adc0-dc375cbffce1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "676bf3f4-9c9e-4731-a348-0857f213c05f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_rect
+		(start -17.5 -10)
+		(end 17.5 10)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "aaa45810-fe38-40e4-9e24-3e58103efbba")
+	)
+	(fp_text user "Bat+"
+		(at 10.16 7.62 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "24151f60-db50-4567-a108-2807f94bd0cf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "Vout-"
+		(at 7.62 2.54 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "3c191875-b964-471e-8910-54f69b69deaf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "Vout+"
+		(at 7.62 -2.54 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "9d2d82fb-b09b-4806-9490-3f04d6e7d4bd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "Bat-"
+		(at 10.16 -7.62 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "a7d28ab4-2d70-49d3-8e21-794b501bbb31")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "d010eaa8-51f7-44b9-b61c-23ed7ad85dd3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at 15.24 -7.62)
+		(size 2.54 1.27)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(thermal_bridge_angle 45)
+		(uuid "e7ec3257-2933-40a8-8b44-f5af54d2235d")
+	)
+	(pad "2" thru_hole roundrect
+		(at 15.24 -2.54)
+		(size 2.54 1.27)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(thermal_bridge_angle 45)
+		(uuid "ca01f4a7-0f00-4eb7-8a60-12f667188739")
+	)
+	(pad "3" thru_hole roundrect
+		(at 15.24 2.54)
+		(size 2.54 1.27)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(thermal_bridge_angle 45)
+		(uuid "352cf025-737b-4921-9820-7528165368dd")
+	)
+	(pad "4" thru_hole roundrect
+		(at 15.24 7.62)
+		(size 2.54 1.27)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(thermal_bridge_angle 45)
+		(uuid "b1c00224-401d-4647-a35e-6bcac7966f6a")
+	)
+	(embedded_fonts no)
+)

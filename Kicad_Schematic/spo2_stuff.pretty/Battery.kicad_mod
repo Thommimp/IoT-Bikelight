@@ -1,0 +1,156 @@
+(footprint "Battery"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 2 3.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "d5303803-147c-4a93-9bd0-c959e63b7d24")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Battery"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "6f4e1814-83d7-482c-9c82-1af7581f7fac")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f63302be-c3e4-454f-8697-2a486ffaae47")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "21bb9afa-a1fc-4394-957a-43d1c2b14528")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -3.5 -2.5)
+		(end 4 -2.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "49a5d2b0-e3b3-40cd-aa07-199ffc30c1fc")
+	)
+	(fp_line
+		(start -3.5 1)
+		(end -3.5 -2.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "ef234ada-40fb-4a7f-aace-7da5d9b77435")
+	)
+	(fp_line
+		(start 4 -2.5)
+		(end 4 1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "07d1f5be-4b80-43d2-95c0-a19e12f8bddb")
+	)
+	(fp_line
+		(start 4 1)
+		(end -3.5 1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "fc1b66c5-d89d-4bc2-b429-52bdb1d26f56")
+	)
+	(fp_text user "Bat+"
+		(at -3.5 -1 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "1c849f7a-da05-49cb-b8fe-f1710fcdea54")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "Bat-"
+		(at 0.25 -0.75 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "bcf01a55-fa3e-49d4-9a82-6f8834587bd4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "64b9f0f6-d062-4e1d-981d-86fc5752a92d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at -2 0)
+		(size 2.54 1.27)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(thermal_bridge_angle 45)
+		(uuid "a1e15e86-c038-42a1-ba37-2897bd2a64b9")
+	)
+	(pad "2" thru_hole roundrect
+		(at 2 0)
+		(size 2.54 1.27)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(thermal_bridge_angle 45)
+		(uuid "8183944b-28e6-4af9-a020-06211afcfaa4")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,6 @@
+{
+    "files.associations": {
+        "atomic": "cpp"
+    },
+    "idf.portWin": "COM6"
+}
